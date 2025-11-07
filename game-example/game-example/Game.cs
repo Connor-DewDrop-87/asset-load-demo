@@ -1,5 +1,6 @@
 ﻿// Include the namespaces (code libraries) you need below.
 using System;
+using System.IO;
 using System.Numerics;
 
 // The namespace your code is in.
@@ -20,7 +21,11 @@ namespace MohawkGame2D
         {
             Window.SetTitle("Cool Game");
             Window.SetSize(400, 400);
+            // Where are we?
+            string cwd = Directory.GetCurrentDirectory();
+            Console.WriteLine(cwd);
             // Load Graphics
+            //face = Graphics.LoadTexture("../../../../assets/graphics/male_face.jpg");
         }
 
         /// <summary>
@@ -30,6 +35,7 @@ namespace MohawkGame2D
         {
             Window.ClearBackground(Color.OffWhite);
             // Show graphics
+            //Graphics.Draw(face, 200, 200);
         }
     }
 
